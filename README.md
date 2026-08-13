@@ -214,7 +214,7 @@ Design features include:
 
 PROJECT FILES
 
-praki14.pbix — Power BI project file
+Super_Store_Sales_Analysis.pbix — Power BI project file
 
 Dashboard screenshots — Sales Analysis, Sales & Profit Performance, Customer & Product Performance
 
